@@ -1,0 +1,234 @@
+EXERCISE BIOMECHANICS KNOWLEDGE BASE
+For RAG — Exercise Form Coaching System
+
+Sources: Schoenfeld (2010); Escamilla et al. (2009); NSCA Essentials of Strength Training; ACE Exercise Library; Delavier Strength Training Anatomy; ACSM Guidelines
+
+---
+
+SQUAT — OVERVIEW
+
+The squat is a compound lower body movement that loads the quadriceps, gluteals, hamstrings, and spinal erectors simultaneously. Correct execution begins with a hip-width to shoulder-width stance, toes pointing slightly outward between 15 and 30 degrees. During descent, the hips move back and down while the knees track directly over the second and third toes. The chest stays tall with a neutral lumbar curve throughout. Descent continues until the hip crease drops below the top of the knee, which is the full parallel or below-parallel position. Correct knee flexion angle at full depth is 90 degrees or more. The trunk angle from vertical should not exceed 45 degrees. Inward knee deviation from the hip-ankle neutral axis should not exceed 10 degrees. The lumbar spine maintains its natural lordosis throughout the entire movement.
+
+---
+
+SQUAT — KNEE VALGUS
+
+Knee valgus in the squat is the inward collapse of one or both knees during descent or ascent. The knee deviates medially beyond the line running from the hip centre to the second toe. When inward deviation exceeds 10 degrees from the neutral hip-ankle axis, it is classified as a significant fault. This error increases patellar tendon stress by 25 to 30 percent compared to neutral alignment and elevates medial collateral ligament loading. As valgus deviation increases, the moment arm at the knee joint grows, compressing the medial compartment of the tibiofemoral joint unevenly. Repeated loading in this position contributes to patellar tendinopathy, medial compartment cartilage degradation, and is a primary mechanism of anterior cruciate ligament injury under axial load.
+
+The most common cause of knee valgus is weakness of the gluteus medius, which is the primary hip abductor and external rotator. When the gluteus medius is underactivated or insufficiently developed, the hip adductors dominate during loaded flexion and pull the knee inward. The second most common cause is limited ankle dorsiflexion. When the ankle cannot flex adequately, the foot pronates inward, which drives tibial internal rotation that terminates as medial knee collapse. Structural foot pronation and flat-footedness create the same chain through the tibia and femur. Hip flexor tightness alters pelvic mechanics during descent and indirectly affects knee tracking. Fatigue is also a significant factor because even athletes with good technique under light loads will demonstrate valgus as sets progress and gluteal endurance depletes.
+
+Corrective cues for knee valgus include actively pushing the knees outward over the toes during descent, using the phrase "spread the floor apart with your feet" to activate the hip abductors in real time. Pre-activation with lateral band walks, placing a resistance band above the knees and stepping sideways for 10 to 15 steps each direction, significantly reduces valgus tendency by priming the gluteus medius before loading. Ankle dorsiflexion work through calf stretching, ankle circles, and heel-elevated squat holds progressively improves the mobility contributing to the fault. Temporarily elevating the heels by 1 to 2 centimetres removes the ankle restriction component and provides immediate improvement, confirming whether ankle mobility is the primary driver. Single-leg exercises including Bulgarian split squats and lateral step-downs isolate and strengthen the gluteus medius under load to address the underlying cause over multiple training cycles.
+
+---
+
+SQUAT — INSUFFICIENT DEPTH
+
+Insufficient depth in the squat means the knee flexion angle does not reach 90 degrees at the bottom of the movement, leaving the thigh above parallel to the floor and the hip crease above the top of the knee. Research consistently shows that below-parallel squats produce significantly greater gluteus maximus activation than partial squats. Consistently stopping above parallel underloads the posterior chain and shifts disproportionate stress to the patellar tendon by concentrating the knee loading without the benefit of full posterior chain contribution.
+
+Limited ankle dorsiflexion is the most common cause of insufficient depth. When the ankle cannot flex enough, the heel wants to rise and the body compensates by shortening the range of motion rather than allowing the heel to leave the floor. Hip flexor tightness limits hip flexion and causes the pelvis to tuck before adequate depth is reached. Hip socket anatomy varies between individuals and some people have a bony block from the acetabular structure that prevents full depth without lumbar compromise. For these individuals, forcing depth causes spinal flexion rather than achieving genuine hip flexion depth. Fear and apprehension lead beginners to stop at the point where control feels uncertain, typically well above parallel. Weak quadriceps create hesitation to descend into the range where the demand on the terminal extension strength is highest.
+
+Corrective strategies for insufficient depth include the goblet squat, holding a weight in front of the chest as a counterbalance, which allows exploration of greater depth while building the movement pattern. Daily ankle stretching including straight-leg and bent-knee calf stretches progressively improves dorsiflexion. Box squats to a box set at a target depth, progressively lowered over weeks, train the specific range systematically. Heel elevation through small plates or squat shoes removes the ankle restriction temporarily and allows the correct depth movement to be practiced. Hip mobility work using 90/90 stretches, pigeon pose, and controlled articular rotations improves the hip flexion range before it limits squat depth.
+
+---
+
+SQUAT — EXCESSIVE FORWARD LEAN
+
+Excessive forward lean in the squat is defined as trunk inclination beyond 45 degrees from vertical during the descent or ascent phase. This shifts the barbell's centre of mass forward of the base of support, converts the squat from a knee-dominant to a hip-dominant movement, and multiplies the lumbar extensor moment arm. The further the barbell travels in front of the midfoot, the greater the torque demand on the lumbar erectors to resist the bending moment. Beyond 45 degrees of trunk inclination, compressive and shear forces on the L4-L5 and L5-S1 intervertebral discs increase to levels associated with elevated disc injury risk, particularly on the ascent phase when spinal loads are highest.
+
+Limited ankle dorsiflexion causes forward lean because the body leans forward to maintain balance when the ankles cannot flex adequately. Thoracic kyphosis prevents the upper back from remaining upright and creates a cascading forward collapse of the trunk. Weak spinal erectors lack the capacity to hold the torso upright against the gravitational demand of the loaded position. Individuals with proportionally longer femurs relative to their torso length must lean forward more to keep the barbell over the midfoot, which is an anatomical variation that should be accommodated rather than forcibly corrected. High-bar and low-bar squat positions have different acceptable trunk angles and mismatching the technique to the bar position creates inappropriate expectations.
+
+Corrective strategies include thoracic mobility work using foam rolling and extension exercises over a roller to reduce kyphosis and allow the trunk to stay upright. Front squats force an upright posture because forward lean causes the bar to fall, making them an effective training tool for learning vertical positioning under lighter load. Goblet squats with a counterbalanced weight have the same effect. Strengthening the spinal erectors with good mornings, back extensions, and Romanian deadlifts builds the capacity to maintain position under load. Addressing ankle dorsiflexion simultaneously is essential because it is often a co-contributing factor.
+
+---
+
+DEADLIFT — OVERVIEW
+
+The deadlift is a posterior chain compound pull from the floor that requires coordinated strength across the full body while maintaining precise spinal alignment through the range of motion where mechanical disadvantage is greatest. Correct setup places the feet hip-width apart with the bar over the mid-foot approximately 2 to 3 centimetres from the shins. Before lifting, the lifter braces the core through intra-abdominal pressure, creates a proud chest by extending the thoracic spine, and engages the lats. The pull initiates through leg drive, the bar travels vertically close to the body, and the hips and shoulders rise at the same rate. At lockout the hips extend fully without lumbar hyperextension. The back angle from horizontal at lift-off is approximately 45 degrees, varying with individual limb proportions. Lumbar flexion from neutral should not exceed 30 degrees at any point. Hip angle at lift-off should be between 70 and 100 degrees to allow adequate quadriceps contribution.
+
+---
+
+DEADLIFT — ROUND BACK
+
+Round back in the deadlift describes flexion of the lumbar spine beyond the neutral lordotic curve during any phase of the movement. Lumbar flexion beyond 30 degrees from neutral, particularly under load at the bottom of the movement when the bar is close to the floor, is associated with significantly elevated disc injury risk. Research by Escamilla et al. documents that conventional deadlift with neutral spine produces substantially lower lumbar shear forces than the same lift performed with lumbar flexion, and that L4-L5 disc compressive forces reach potentially injurious levels when lumbar flexion exceeds 30 degrees under load.
+
+The most fundamental cause is a poor hip hinge motor pattern, where the lifter bends at the lumbar spine rather than flexing at the hip joint. This is primarily a movement education problem rather than a strength problem in most beginners. Hamstring tightness limits posterior pelvic tilt and forces the lumbar spine to flex as the lifter reaches for the bar. Weak spinal erectors cannot resist the gravitational moment driving the spine into flexion under heavy load. Failure to engage the latissimus dorsi allows the upper back to round and the lower back to follow, because the lats function as an active spinal stabiliser when properly engaged. Setting the hips too high at the start of the pull places the torso more horizontal, increasing the mechanical demand that causes spinal rounding.
+
+Corrective strategies for round back include hip hinge drills where the lifter stands close to a wall and pushes the hips back to touch it while keeping the back flat, progressively developing the movement pattern before adding load. Romanian deadlifts with a dowel pressed along the spine provide biofeedback about spinal position throughout the hinge. The cue "chest up" or "proud chest" reliably produces lumbar extension in most lifters. Reducing the load to a weight where neutral spine can be maintained for all repetitions and rebuilding from that point is essential when the error is load-driven. The cue "protect your armpits" activates the lats, which brace the thoracic and lumbar spine from above.
+
+---
+
+DEADLIFT — STIFF-LEG COMPENSATION
+
+Stiff-leg compensation in the deadlift occurs when the hip angle at lift-off exceeds 160 degrees, meaning the legs are nearly straight as the bar leaves the floor. This converts a conventional deadlift into a stiff-legged or Romanian deadlift variant, removing the quadriceps from the initial pull phase and transferring the entire load to the lumbar erectors and hamstrings. Without knee drive from the floor, the lower back must produce all the extension torque from lift-off, dramatically increasing shear forces at L4-L5.
+
+The most common cause is an incorrect understanding of setup position, where the lifter stands upright and hinges at the hip to reach the bar, leaving the legs too straight. When the bar is set too far from the shins at setup, reaching for it without adjusting the knees results in a high-hip, straight-leg position. Lifters with habituation to Romanian deadlift patterns may default to that setup when attempting conventional deadlifts. Proportionally weak quadriceps relative to hamstrings and back may cause unconscious avoidance of the knee-bend position because the straight-leg version feels more manageable with the muscles currently available.
+
+Corrective strategies include the setup cue "sit into the bar," instructing the lifter to lower the hips until the shins contact the bar before gripping and initiating the pull. The cue "push the floor away" reframes the deadlift as a leg press from the floor, activating the quadriceps from lift-off. Deficit deadlifts performed while standing on a 3 to 5 centimetre platform increase the range of motion and require greater knee bend at setup. Pause deadlifts with a brief hold 5 centimetres from the floor reinforce proper hip and knee position at the critical point of the pull. Lateral video review makes the high-hip position immediately obvious to the lifter and is more instructive than verbal cues alone.
+
+---
+
+PUSHUP — OVERVIEW
+
+The pushup is a closed-chain upper body pressing exercise that trains the pectoralis major, anterior deltoid, triceps, serratus anterior, and core stabilisers simultaneously. Correct pushup technique requires a rigid plank position with hands slightly wider than shoulder-width and fingers pointing forward or slightly outward. The elbows should be at approximately 45 degrees from the torso, not 90 degrees. The hips must remain level with the shoulders and ankles throughout, within 10 degrees of the shoulder-ankle line. The descent is controlled, with the elbows moving back toward the feet rather than flaring out to the sides. Wrists sit directly below or slightly wider than the shoulders.
+
+---
+
+PUSHUP — HIP SAG
+
+Hip sag in the pushup occurs when the pelvis drops below the straight line from shoulder to ankle, creating lumbar hyperextension. It is the most common pushup error and signals insufficient core endurance or failure to activate the gluteals. When the hip drops more than 10 degrees below the shoulder-ankle line, the posterior lumbar elements including facet joints and disc annulus experience compressive and shear stress. The transversus abdominis and obliques lose their mechanical advantage in the hyperextended position, meaning the exercise no longer provides the core training stimulus it was intended to deliver. Serratus anterior disengagement typically accompanies hip sag, creating scapular winging and elevating shoulder impingement risk.
+
+Insufficient transversus abdominis activation is the primary cause, as the deepest abdominal layer fatigues or is never properly engaged, allowing the pelvis to descend. Not actively contracting the gluteals removes a major pelvic stability contributor. Many exercisers do not feel their hips dropping because they lack proprioceptive reference for neutral plank alignment. Performing more repetitions than current strength and endurance allows drives hip sag as neuromuscular fatigue accumulates.
+
+Corrective strategies include practising a plank hold with perfect alignment for 20 to 30 seconds before attempting pushup sets, establishing the baseline neuromuscular pattern. Regression to knee pushups allows full repetitions with maintained alignment and is not a failure but the appropriate training progression. Incline pushups with hands on a surface 45 to 60 centimetres high reduce the effective body weight being pressed and allow proper form to be learned at a lower load. Actively squeezing the gluteals throughout each repetition significantly reduces hip sag tendency. The cue "draw your navel gently toward your spine" activates the transversus abdominis. Placing a stick or dowel along the spine during practice provides tactile feedback when the hips drop away from the reference point.
+
+---
+
+PUSHUP — ELBOW FLARE
+
+Elbow flare in the pushup is defined as the elbows abducting more than 60 degrees from the torso, creating a T-shape where the arms are nearly perpendicular to the body. This is the most damaging pushup fault for shoulder health over sustained training. At 90 degrees of abduction combined with internal rotation during the pressing movement, the supraspinatus tendon is compressed under the acromion in the position associated with subacromial impingement syndrome. Repeated loading in this position with high volume training contributes to labral damage and anterior capsule stress at the glenohumeral joint.
+
+The wide-elbow pushup is widely depicted in popular fitness media as standard form, and many people simply reproduce what they have seen. Limited shoulder internal rotation mobility makes the 45-degree elbow position feel uncomfortable compared to the wider position that places less demand on internal rotation range. When triceps strength is relatively low, the wider position reduces triceps contribution at the cost of anterior shoulder overload. Hand placement that is too wide naturally leads to elbow flare because the arm path follows the angle set by the hand position.
+
+Corrective strategies include the cue "make a 45-degree arrow shape with your arms and torso" which is consistently the most effective single instruction. The cue "tuck your elbows toward your hips as you lower" reliably pulls the elbows inward during the descent phase. Checking and adjusting hand placement to directly below the shoulders or slightly narrower constrains the elbow path mechanically. Shoulder external rotation work through band pull-aparts, wall slides, and face pulls improves the mobility range that makes the correct arm position feel natural. Rotating the hands outward slightly at setup, so the fingertips point at about 45 degrees outward, is a commonly used adjustment that naturally encourages the elbows to track back rather than out.
+
+---
+
+LUNGE — OVERVIEW
+
+The forward lunge is a unilateral lower body exercise training the quadriceps, gluteals, and hip stabilisers while challenging balance and proprioception. The step length should position the front knee over the front foot with the shin close to vertical. The trunk remains upright with no more than 20 degrees of forward lean from vertical. Both knees form approximately 90-degree angles at the bottom position. The knee should track directly over the second toe with no inward or outward deviation. Acceptable forward travel of the knee past the toe is up to approximately 5 centimetres in normalised units before patellar stress becomes clinically significant.
+
+---
+
+LUNGE — KNEE PAST TOE
+
+Excessive forward knee travel in the lunge occurs when the front knee moves significantly beyond the vertical line of the toes. Knee travel beyond approximately 5 centimetres past the toe in normalised measurement is associated with elevated patellar tendon stress and patellofemoral compression. As the knee travels forward, the moment arm at the patellofemoral joint increases, raising compressive force on the articular cartilage and tensile force on the patellar tendon. Repetitive overloading in this position contributes to patellofemoral pain syndrome, particularly in athletes performing high-volume lunge training.
+
+The most direct cause is a step length that is too short. A short step forces the shin to angle forward dramatically to reach the bottom position, carrying the knee well past the toe. Limited ankle dorsiflexion produces the same outcome because the shin drives forward to accommodate depth when the ankle cannot flex adequately. Thinking of the lunge as a knee-bending rather than a hip-lowering movement drives the knee forward rather than the body downward. Fast, uncontrolled descent generates momentum that carries the knee forward before the neuromuscular system can control the position.
+
+Corrective strategies include taking a significantly wider step and practising stepping to a line marked at the appropriate distance. The cue "keep your shin as close to vertical as possible as you lower" redirects attention from knee position to shin angle, which is easier to self-monitor. Ankle mobility work through calf stretching and dorsiflexion drills expands the available range at the ankle. The wall-constrained lunge places the front foot close to a wall so the wall limits forward knee travel, with the foot progressively moved further away as mechanics improve.
+
+---
+
+LUNGE — EXCESSIVE TRUNK LEAN
+
+Excessive trunk lean in the lunge is forward inclination of the torso beyond 20 degrees from vertical during descent. This shifts the centre of mass anteriorly, converts the movement from a balanced lower-body exercise into a hip-extensor-dominant movement with increased lumbar demand, and reduces the quadriceps training stimulus. At trunk angles beyond 20 degrees, the lower back extensors must work harder to resist the bending moment and the exercise no longer trains the intended muscle groups in the intended proportions.
+
+Tight iliopsoas muscles limit hip extension on the back leg, pulling the pelvis into anterior tilt and dragging the torso forward. Without sufficient anti-flexion core strength, the trunk falls forward as the centre of gravity shifts during descent. A step length that is too long may force forward lean to reach the bottom position while maintaining balance. Allowing the head to drop toward the floor tends to pull the entire torso into forward flexion.
+
+Corrective strategies include hip flexor stretching through couch stretches, low lunge holds with posterior pelvic tilt, and half-kneeling rotations to restore hip extension range on the rear leg. The cue "keep your chest up and your shoulders directly over your hips throughout the movement" is consistently effective. Directing gaze to a fixed point at eye level on the wall in front maintains head and torso positioning. The reverse lunge, stepping backward rather than forward, produces less trunk lean naturally and is an appropriate starting variation for those with hip flexor tightness.
+
+---
+
+PLANK — OVERVIEW
+
+The plank is an isometric core stabilisation exercise requiring the full body to maintain a rigid horizontal alignment against gravity. In the forearm plank, elbows are directly under the shoulders with forearms flat on the floor. The body forms a straight line from ankle to ear with a neutral pelvis, natural lumbar lordosis, and the head aligned with the cervical spine. The transversus abdominis, internal and external obliques, rectus abdominis, and gluteals contract together to maintain this position. The hip should deviate no more than 10 degrees below the shoulder-ankle line and no more than 15 degrees above it. Research shows that meaningful core activation occurs within the first 20 to 60 seconds of a correctly executed plank, and that prolonged holds beyond the point of form breakdown produce diminishing returns.
+
+---
+
+PLANK — HIP DROP
+
+Hip drop in the plank describes the pelvis falling more than 10 degrees below the shoulder-ankle line, creating lumbar hyperextension. This is the most common plank error and typically begins within 20 to 30 seconds in individuals with limited core endurance. When the hips drop, the transversus abdominis loses its mechanical advantage, the lumbar spine moves into hyperextension rather than neutral, and the posterior lumbar elements experience compressive stress. The exercise no longer provides its intended core stabilisation training stimulus once the hip has dropped.
+
+Insufficient transversus abdominis activation means the deepest abdominal layer either is not engaged or fatigues before the end of the planned hold duration. Not actively contracting the gluteus maximus removes a direct pelvic position stabiliser. Even well-trained athletes will experience hip drop as hold duration exceeds neuromuscular capacity. Many people are unaware their hips have dropped without visual or tactile feedback.
+
+Corrective strategies include actively squeezing the gluteus maximus, which is both the most powerful hip extensor and a direct pelvic stabiliser. The cue "tuck your tailbone slightly toward your heels" or "push your pubic bone toward the floor" engages the lower abdominals and levels the hips. Shortening hold duration to 15 to 20 seconds with perfect form is more effective than extending holds beyond the point of hip drop. Regression to a knee plank maintains the core activation stimulus at a manageable load. A partner placing a hand on the lower back, or the exerciser monitoring their own lower back with one hand during learning, provides immediate correction feedback.
+
+---
+
+PLANK — HIP PIKE
+
+Hip pike in the plank describes the pelvis rising more than 15 degrees above the shoulder-ankle line. While less acutely dangerous than hip drop, piking removes the lumbar and abdominal training stimulus and converts the exercise into a shoulder stabilisation challenge. The lower back extensors are no longer loaded in the position they need to be trained in, and the core muscles are in a shortened range where their activation contribution is reduced.
+
+Lumbar extension discomfort or fatigue leads exercisers to unconsciously raise the hips to relieve pressure, an intuitive compensation that eliminates the exercise's therapeutic purpose. Some people understand a downward-dog-like raised-hip position as a plank variant and apply this misunderstanding to the forearm plank. Very tight hamstrings pull the pelvis posteriorly when the legs are straight, elevating the hips above the correct line.
+
+Corrective strategies include the cue "lower your hips until they align with your shoulders and heels." Balancing a foam roller across the lower back provides instant tactile correction when the hips rise above the correct position. Lateral view mirror or video feedback makes misalignment immediately obvious. Hamstring flexibility work before training sessions can temporarily reduce the posterior pelvic tilt tendency that drives piking.
+
+---
+
+BICEP CURL — OVERVIEW AND COMMON ERRORS
+
+The bicep curl is an isolation exercise for the biceps brachii and brachialis. Correct form requires the upper arm to remain stationary at the side while the forearm rotates upward through a full arc of motion. The wrist stays neutral and the shoulder does not roll forward. The most common error is using body momentum by swinging the trunk backward to initiate the upward phase, which shifts load from the biceps to the lumbar erectors and reduces the training stimulus. Correction involves reducing the load and performing the movement with the back pressed against a wall to eliminate trunk swing. A second common error is the elbow drifting forward at the top of the curl, which occurs when the exerciser tries to increase range by rolling the shoulder forward. The elbow should remain at the side or only slightly in front of the shoulder. Seated incline curls isolate the biceps and eliminate this compensation. Wrist flexion during the curl indicates grip fatigue or improper wrist mechanics and is corrected by using a hammer grip variation or explicitly cuing a neutral wrist throughout.
+
+---
+
+OVERHEAD PRESS — OVERVIEW AND COMMON ERRORS
+
+The overhead press trains the deltoids, upper trapezius, and triceps. Correct form begins with the bar or dumbbells at shoulder height and elbows at 45 to 75 degrees from the torso. The core braces to protect the lumbar spine throughout. The most significant error is excessive lumbar arch during the press, where insufficient shoulder mobility causes compensation through lumbar hyperextension. This transfers the pressing demand from the shoulders to the lumbar spine and is corrected by improving shoulder flexion mobility and bracing the core tightly, or by using a seated variation that eliminates the lumbar compensation. Wide elbow flare beyond 75 degrees from the torso during the press reduces shoulder joint stability and is corrected by positioning the elbows slightly forward of the frontal plane and building rotator cuff strength through external rotation exercises. Bar path deviation where the bar presses forward rather than vertically overhead is corrected with lat stretching and the cue to press the bar back and up over the ear.
+
+---
+
+BENT-OVER ROW — OVERVIEW AND COMMON ERRORS
+
+The bent-over row targets the latissimus dorsi, rhomboids, rear deltoids, and biceps. Correct form requires a hip-hinge position with the torso at approximately 45 degrees from horizontal and a neutral spine. The bar or dumbbells pull toward the lower abdomen or upper hip with elbows driving behind the body. The most common error is the torso rising during the pull, converting the movement into an upright row and shifting load to the upper trapezius and away from the intended back musculature. Correction involves using a chest-supported row variation or reducing load and slowing the eccentric phase. Lumbar rounding during the row follows the same mechanics as deadlift round back and is addressed the same way through hip hinge mobility work and load reduction. Pulling to the upper chest rather than the lower abdomen places the shoulder in an impingement-prone position and is corrected by cueing the elbows to drive behind the body rather than upward.
+
+---
+
+PULL-UP AND CHIN-UP — OVERVIEW AND COMMON ERRORS
+
+The pull-up and chin-up train the latissimus dorsi, biceps, and rear deltoids through a vertical pulling pattern. Correct form requires a full dead hang starting position with the shoulders elevated toward the ears, followed by scapular depression before the arms bend, then elbow drive down and back until the chin clears the bar. The most common error is kipping, where the body swings to generate momentum, which reduces the strength stimulus and places dynamic load on the shoulder joint at vulnerable positions. Strict dead-hang repetitions are the correct standard for strength development. Failing to reach a full dead hang at the bottom of each repetition reduces the effective range of motion and limits lat development. Band-assisted strict pull-ups and negative-only eccentric pull-ups build the pulling strength required for unassisted full-range repetitions. Initiating the pull with the arms rather than first depressing the scapulae produces a bicep-dominant rather than lat-dominant movement, and is corrected with scapular pull-up drills where the body rises slightly by scapular depression alone before the elbows bend.
+
+---
+
+HIP THRUST — OVERVIEW AND COMMON ERRORS
+
+The hip thrust is a primary gluteal strength exercise performed with the upper back on a bench and a barbell across the hip crease. Correct form drives through the heels to extend the hips until the thighs are parallel to the floor, with a neutral spine at lockout and maximum gluteal contraction. The most common error is lumbar hyperextension at lockout, where the exerciser arches the lower back to increase height rather than achieving the movement through true hip extension. Correction uses a posterior pelvic tilt cue at lockout and focuses on glute squeeze rather than height. Feet positioned too far forward create a knee angle greater than 90 degrees at the top, reducing quadriceps contribution and changing the moment arm for gluteal loading. The correct foot position creates approximately 90-degree knee flexion and a vertical shin at lockout. Knee valgus during the hip thrust follows the same mechanism as squat knee valgus and is addressed with resistance band placement above the knees and hip abductor strengthening.
+
+---
+
+GLUTE BRIDGE — OVERVIEW AND COMMON ERRORS
+
+The glute bridge is a floor-based version of the hip thrust training the same posterior chain muscles with lower load. Correct form requires feet hip-width apart with knees at 90 degrees, driving through the heels to lift the pelvis until a straight knee-to-shoulder line is achieved, holding the peak contraction for two to three seconds. The most common error is hamstring cramping rather than gluteal activation, which occurs when the feet are placed too close to the body reducing the quadriceps contribution, or when hip flexor tightness inhibits full glute activation. Moving the feet further from the body so the shins become more vertical, combined with pre-session glute activation drills, addresses this. Lumbar hyperextension at the top position follows the same overcorrection pattern as the hip thrust and is addressed with the same posterior pelvic tilt cue.
+
+---
+
+SHOULDER INJURY PREVENTION IN PRESSING MOVEMENTS
+
+The shoulder joint is the most mobile and consequently the least stable joint in the body. In any pressing movement — pushup, overhead press, or bench press variation — the rotator cuff muscles stabilise the humeral head in the glenoid socket while the prime movers generate force. When pressing volume is high and rotator cuff strength is disproportionately low relative to the prime movers, the humeral head translates anteriorly or superiorly under load, compressing soft tissue structures and leading to impingement. The key preventive principle is to match pressing volume with an equal or greater volume of pulling exercises to maintain front-to-back shoulder balance. External rotation strength in particular protects the posterior capsule and prevents the humeral head migration that leads to impingement and labral stress.
+
+---
+
+LUMBAR SPINE PROTECTION IN LOADED EXERCISES
+
+The lumbar spine is at greatest risk during exercises where the spine is loaded in a flexed position under significant axial force. The intervertebral discs are most vulnerable when the spine is both flexed and compressed, as occurs in a round-back deadlift or a squat with both forward lean and butt wink. The protective mechanism is intra-abdominal pressure generated by simultaneous activation of the diaphragm, pelvic floor, obliques, and transversus abdominis. This creates a rigid hydraulic cylinder around the lumbar spine that resists the bending moment. The Valsalva manoeuvre — inhaling deeply and holding while bracing — generates maximal intra-abdominal pressure for the heaviest lifts. For lighter training, a gentler brace throughout the set is sufficient. The lumbar spine should maintain its natural lordosis in all loaded exercises. Any flattening of the lumbar curve under load should be treated as a technical error requiring immediate correction.
+
+---
+
+KNEE HEALTH IN LOWER BODY EXERCISES
+
+The knee joint is a hinge joint with limited frontal plane mobility, meaning forces that act in the medial-lateral direction are not distributed across articular surfaces designed for them. Valgus force at the knee — the inward collapse pattern seen in squat, lunge, and deadlift — simultaneously compresses the medial compartment and stretches the lateral structures including the iliotibial band. Chronic exposure to valgus loading without correction contributes to medial compartment osteoarthritis, patellar tracking dysfunction, and lateral knee pain. The primary protective factors are adequate hip abductor strength to resist adduction moments, adequate ankle dorsiflexion to prevent compensatory pronation, and correct foot strike mechanics. Training that includes single-leg work such as Bulgarian split squats, step-ups, and single-leg deadlifts builds the unilateral stability that bilateral exercises cannot fully develop.
+
+---
+
+CORE STABILITY PRINCIPLES FOR ALL EXERCISES
+
+Core stability refers to the ability to maintain spinal position against external forces during dynamic exercise. The core functions as a rigid canister: the diaphragm forms the top, the pelvic floor forms the bottom, and the transversus abdominis, multifidus, obliques, and quadratus lumborum form the sides. When all these muscles co-contract, they create the intra-abdominal pressure that protects the spine. In all loaded exercises — squats, deadlifts, rows, presses — the core must be engaged before the external load is applied. The sequence is brace first, then move. Allowing the core to disengage mid-set, as happens in hip sag during pushups or trunk rounding during deadlifts, exposes the passive structures of the spine to forces they are not designed to manage. Progressive core training from planks and dead bugs to loaded carries and anti-rotation exercises builds the endurance and co-contraction capacity required to maintain core stability under increasing training demands.
+
+---
+
+WARM-UP AND ACTIVATION PRINCIPLES
+
+Form errors frequently originate not from ignorance of correct technique but from insufficient warm-up and activation before training. Muscles that have not been progressively loaded before the working sets cannot produce the force required to maintain correct joint positions under load. A structured warm-up for lower body training includes hip circles, leg swings, bodyweight squats with emphasis on depth and tracking, lateral band walks to activate the gluteus medius, and hip flexor stretches. A structured warm-up for upper body training includes shoulder circles, band pull-aparts, face pulls, and light sets of the primary movement pattern with progressive loading. The warm-up should be specific to the movement being trained and should address the particular muscles responsible for maintaining the key alignment points most likely to break down in that exercise.
+
+---
+
+TEMPO AND LOAD SELECTION PRINCIPLES
+
+Many form errors are load-driven or speed-driven rather than reflecting a permanent technical limitation. At appropriate loads with controlled tempo, most individuals demonstrate adequate technique. As load increases or as tempo becomes uncontrolled, errors emerge. The principle of technical mastery before load progression holds that an individual should be able to perform the target repetition range with correct form before adding weight. Signs that load is too high include form breakdown in the final repetitions of a set, inability to control the eccentric phase, and compensatory patterns such as valgus collapse or spinal rounding that are absent at lighter loads. Controlled tempo — typically 2 to 3 seconds on the eccentric phase — reduces momentum-driven errors and increases time under tension in the correct position, reinforcing the neuromuscular pattern required for safe and effective lifting.
+
+---
+
+REFERENCES
+
+Schoenfeld, B. J. (2010). Squatting kinematics and kinetics and their application to exercise performance. Journal of Strength and Conditioning Research, 24(12), 3497-3506.
+
+Escamilla, R. F., et al. (2009). A three-dimensional biomechanical analysis of the squat during varying stance widths. Medicine and Science in Sports and Exercise, 33(6), 984-998.
+
+Haff, G. G., and Triplett, N. T. (Eds.) (2016). Essentials of Strength Training and Conditioning (4th ed.). Human Kinetics (NSCA).
+
+American Council on Exercise (ACE) (2022). ACE Exercise Library. American Council on Exercise.
+
+Delavier, F. (2010). Strength Training Anatomy (3rd ed.). Human Kinetics.
+
+Raza, A., et al. (2023). LogRF: An approach to human pose estimation using skeleton landmarks for physiotherapy fitness exercise correction. IEEE Access, 11, 107930-107939.
+
+American College of Sports Medicine (2021). ACSM's Guidelines for Exercise Testing and Prescription (11th ed.). Wolters Kluwer.
